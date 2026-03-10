@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>sylveon</title>
+</head>
+
+<body style="background:pink;text-align:center;font-family:Arial;">
+
+<h1>💖 sylveon chat 💖</h1>
+
+<input id="msg" placeholder="Digite sua mensagem">
+<button onclick="enviar()">Enviar</button>
+
+<ul id="chat"></ul>
+
+<script>
+function enviar(){
+let mensagem = document.getElementById("msg").value
+let item = document.createElement("li")
+item.textContent = mensagem
+document.getElementById("chat").appendChild(item)
+document.getElementById("msg").value=""
+}
+</script>
+
+</body>
+</html>
